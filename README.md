@@ -1,5 +1,15 @@
 # CogniSell — AI Relationship OS
 
+<!-- hackathon-info -->
+> **{Tech: Europe} Munich AI Hackathon** · Jun 2026 · **🏆 Atira Track Winner**
+>
+> Team project, working MVP and live demo in 48 hours. Fork of [duck-ai-yy/CogniSell](https://github.com/duck-ai-yy/CogniSell).
+>
+> **My part:** the *Business Card Agent* (extracts card text, enriches it with real-time public data via Tavily) and the *Email Agent* (writes tailored follow-ups from enriched prospect data, company specs and deal history).
+>
+> 🔗 Live: https://duck-ai-yy.github.io/CogniSell/
+<!-- /hackathon-info -->
+
 **An auditable "second brain" for long-cycle industrial sales.**
 
 👉 **Project Introduction**: [https://duck-ai-yy.github.io/CogniSell/](https://duck-ai-yy.github.io/CogniSell/)
